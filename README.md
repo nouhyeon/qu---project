@@ -1,4 +1,3 @@
-<p align="center"><img src="docs/logo.png" width="420" alt="3D Rusher"></p>
 
 # 🧊 3D Rusher
 
